@@ -1,0 +1,13 @@
+#include <iostream>
+#include <string>
+using nmaspace std;
+
+int main()
+{
+    string nome = "aiko";
+    int idade = 17;
+
+    cout<< "A " << nome << " tem " << idade << " anos " <<endl;
+
+    return 0;
+} 
