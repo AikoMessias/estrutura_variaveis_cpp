@@ -1,0 +1,21 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main()
+{
+       int quantidade = 10;
+       double preco = 5.99;
+       bool ativo = true;
+       char letra = 'A';
+       string nome = "aiko";
+       
+       cout << "A quantidadde e: " << quantidade << endl;
+       cout << "O preco e: " << preco << endl;
+       cout << "A alternativa e: " << letra << endl;
+       cout << "O verdadeiro e: " << ativo << endl;
+       cout << "Meu nome e: " << nome;
+      
+      
+      return 0;
+}
